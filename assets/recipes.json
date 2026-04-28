@@ -1,0 +1,2082 @@
+[
+  {
+    "id": "d-001",
+    "nombre": "Tostada con AOVE y tomate",
+    "huecos": [
+      "desayuno"
+    ],
+    "categorias": [],
+    "kcal": 251.0,
+    "g_cho": 27.5,
+    "g_pro": 6.1,
+    "g_gra": 12.2,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 60,
+        "label": "1 rebanada pan integral"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "1 cda AOVE"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 80,
+        "label": "1/2 tomate maduro"
+      }
+    ],
+    "pasos": [
+      "Tostar el pan.",
+      "Frotar el tomate sobre la tostada.",
+      "Aliñar con AOVE."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "d-002",
+    "nombre": "Yogur con avena y plátano",
+    "huecos": [
+      "desayuno"
+    ],
+    "categorias": [],
+    "kcal": 365.6,
+    "g_cho": 52.5,
+    "g_pro": 13.6,
+    "g_gra": 9.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "19001",
+        "cantidad_g": 200,
+        "label": "1 yogur natural"
+      },
+      {
+        "ciqual_id": "9200",
+        "cantidad_g": 40,
+        "label": "4 cdas avena"
+      },
+      {
+        "ciqual_id": "12001",
+        "cantidad_g": 100,
+        "label": "1 plátano"
+      }
+    ],
+    "pasos": [
+      "Mezclar el yogur con la avena.",
+      "Cortar el plátano y añadir."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "d-003",
+    "nombre": "Tortilla francesa con pan",
+    "huecos": [
+      "desayuno"
+    ],
+    "categorias": [],
+    "kcal": 300.3,
+    "g_cho": 17.3,
+    "g_pro": 17.5,
+    "g_gra": 17.2,
+    "ingredientes": [
+      {
+        "ciqual_id": "22001",
+        "cantidad_g": 110,
+        "label": "2 huevos"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 5,
+        "label": "1 cdita AOVE"
+      },
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 40,
+        "label": "1 rebanada pan integral"
+      }
+    ],
+    "pasos": [
+      "Batir los huevos.",
+      "Cuajar en sartén con AOVE.",
+      "Servir con pan."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "d-004",
+    "nombre": "Café con tostada y queso fresco",
+    "huecos": [
+      "desayuno"
+    ],
+    "categorias": [],
+    "kcal": 248.9,
+    "g_cho": 28.2,
+    "g_pro": 11.8,
+    "g_gra": 9.1,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 60,
+        "label": "1 rebanada pan integral"
+      },
+      {
+        "ciqual_id": "19020",
+        "cantidad_g": 50,
+        "label": "1 porción queso fresco"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 50,
+        "label": "1/2 tomate"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 5,
+        "label": "1 cdita AOVE"
+      }
+    ],
+    "pasos": [
+      "Tostar el pan.",
+      "Cubrir con queso fresco y tomate.",
+      "Aliñar con AOVE."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "d-005",
+    "nombre": "Bowl de avena con manzana y nueces",
+    "huecos": [
+      "desayuno"
+    ],
+    "categorias": [],
+    "kcal": 433.6,
+    "g_cho": 51.3,
+    "g_pro": 15.9,
+    "g_gra": 16.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "9200",
+        "cantidad_g": 50,
+        "label": "5 cdas avena"
+      },
+      {
+        "ciqual_id": "19010",
+        "cantidad_g": 200,
+        "label": "1 vaso leche semi"
+      },
+      {
+        "ciqual_id": "12010",
+        "cantidad_g": 100,
+        "label": "1 manzana"
+      },
+      {
+        "ciqual_id": "15002",
+        "cantidad_g": 15,
+        "label": "1 puñado nueces"
+      }
+    ],
+    "pasos": [
+      "Calentar la leche con la avena.",
+      "Cortar manzana y añadir nueces."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "d-006",
+    "nombre": "Yogur desnatado con fresas y miel",
+    "huecos": [
+      "desayuno"
+    ],
+    "categorias": [],
+    "kcal": 144.4,
+    "g_cho": 24.5,
+    "g_pro": 9.4,
+    "g_gra": 0.6,
+    "ingredientes": [
+      {
+        "ciqual_id": "19002",
+        "cantidad_g": 200,
+        "label": "1 yogur desnatado"
+      },
+      {
+        "ciqual_id": "12015",
+        "cantidad_g": 100,
+        "label": "1 puñado fresas"
+      },
+      {
+        "ciqual_id": "31001",
+        "cantidad_g": 10,
+        "label": "1 cdita miel"
+      }
+    ],
+    "pasos": [
+      "Mezclar yogur, fresas y miel."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "d-007",
+    "nombre": "Tostada de pavo y tomate",
+    "huecos": [
+      "desayuno"
+    ],
+    "categorias": [],
+    "kcal": 245.2,
+    "g_cho": 26.8,
+    "g_pro": 14.7,
+    "g_gra": 7.6,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 60,
+        "label": "1 rebanada pan integral"
+      },
+      {
+        "ciqual_id": "26020",
+        "cantidad_g": 40,
+        "label": "2 lonchas pavo"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 60,
+        "label": "1/2 tomate"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 5,
+        "label": "1 cdita AOVE"
+      }
+    ],
+    "pasos": [
+      "Tostar el pan.",
+      "Cubrir con pavo y tomate.",
+      "Aliñar con AOVE."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "d-008",
+    "nombre": "Tortilla de claras con espinacas",
+    "huecos": [
+      "desayuno"
+    ],
+    "categorias": [],
+    "kcal": 300.4,
+    "g_cho": 17.8,
+    "g_pro": 17.8,
+    "g_gra": 16.6,
+    "ingredientes": [
+      {
+        "ciqual_id": "22001",
+        "cantidad_g": 100,
+        "label": "2 huevos"
+      },
+      {
+        "ciqual_id": "20040",
+        "cantidad_g": 60,
+        "label": "1 puñado espinacas"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 5,
+        "label": "1 cdita AOVE"
+      },
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 40,
+        "label": "1 rebanada pan integral"
+      }
+    ],
+    "pasos": [
+      "Saltear espinacas.",
+      "Añadir huevos batidos y cuajar."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "d-009",
+    "nombre": "Naranja, café y tostada con AOVE",
+    "huecos": [
+      "desayuno"
+    ],
+    "categorias": [],
+    "kcal": 326.6,
+    "g_cho": 43.2,
+    "g_pro": 7.6,
+    "g_gra": 12.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "12002",
+        "cantidad_g": 200,
+        "label": "1 naranja"
+      },
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 60,
+        "label": "1 rebanada pan integral"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "1 cda AOVE"
+      }
+    ],
+    "pasos": [
+      "Exprimir la naranja.",
+      "Tostar el pan y aliñar con AOVE."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "d-010",
+    "nombre": "Bocadillo pequeño de jamón cocido",
+    "huecos": [
+      "desayuno"
+    ],
+    "categorias": [],
+    "kcal": 294.8,
+    "g_cho": 34.9,
+    "g_pro": 14.8,
+    "g_gra": 9.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 80,
+        "label": "panecillo integral"
+      },
+      {
+        "ciqual_id": "26030",
+        "cantidad_g": 40,
+        "label": "2 lonchas jamón cocido"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 50,
+        "label": "1/2 tomate"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 5,
+        "label": "1 cdita AOVE"
+      }
+    ],
+    "pasos": [
+      "Abrir el panecillo.",
+      "Rellenar con tomate, jamón y AOVE."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "m-001",
+    "nombre": "Pieza de fruta y puñado de almendras",
+    "huecos": [
+      "media_manana"
+    ],
+    "categorias": [],
+    "kcal": 196.8,
+    "g_cho": 20.5,
+    "g_pro": 4.7,
+    "g_gra": 10.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "12010",
+        "cantidad_g": 150,
+        "label": "1 manzana"
+      },
+      {
+        "ciqual_id": "15001",
+        "cantidad_g": 20,
+        "label": "1 puñado almendras"
+      }
+    ],
+    "pasos": [
+      "Tomar la manzana con las almendras."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "m-002",
+    "nombre": "Yogur natural con miel",
+    "huecos": [
+      "media_manana"
+    ],
+    "categorias": [],
+    "kcal": 106.7,
+    "g_cho": 14.1,
+    "g_pro": 4.4,
+    "g_gra": 4.1,
+    "ingredientes": [
+      {
+        "ciqual_id": "19001",
+        "cantidad_g": 125,
+        "label": "1 yogur natural"
+      },
+      {
+        "ciqual_id": "31001",
+        "cantidad_g": 10,
+        "label": "1 cdita miel"
+      }
+    ],
+    "pasos": [
+      "Mezclar yogur y miel."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "m-003",
+    "nombre": "Plátano y nueces",
+    "huecos": [
+      "media_manana"
+    ],
+    "categorias": [],
+    "kcal": 208.5,
+    "g_cho": 25.6,
+    "g_pro": 3.7,
+    "g_gra": 10.1,
+    "ingredientes": [
+      {
+        "ciqual_id": "12001",
+        "cantidad_g": 120,
+        "label": "1 plátano"
+      },
+      {
+        "ciqual_id": "15002",
+        "cantidad_g": 15,
+        "label": "1 puñado nueces"
+      }
+    ],
+    "pasos": [
+      "Tomar plátano con nueces."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "m-004",
+    "nombre": "Mini tostada con AOVE y tomate",
+    "huecos": [
+      "media_manana"
+    ],
+    "categorias": [],
+    "kcal": 127.3,
+    "g_cho": 14.1,
+    "g_pro": 3.1,
+    "g_gra": 6.1,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 30,
+        "label": "1/2 rebanada"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 5,
+        "label": "1 cdita AOVE"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 50,
+        "label": "1/2 tomate"
+      }
+    ],
+    "pasos": [
+      "Tostar el pan.",
+      "Frotar tomate y aliñar."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "m-005",
+    "nombre": "Yogur con fresas",
+    "huecos": [
+      "media_manana"
+    ],
+    "categorias": [],
+    "kcal": 101.8,
+    "g_cho": 10.3,
+    "g_pro": 5.0,
+    "g_gra": 4.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "19001",
+        "cantidad_g": 125,
+        "label": "1 yogur natural"
+      },
+      {
+        "ciqual_id": "12015",
+        "cantidad_g": 80,
+        "label": "puñado fresas"
+      }
+    ],
+    "pasos": [
+      "Mezclar."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "m-006",
+    "nombre": "Naranja y almendras",
+    "huecos": [
+      "media_manana"
+    ],
+    "categorias": [],
+    "kcal": 205.8,
+    "g_cho": 20.3,
+    "g_pro": 6.4,
+    "g_gra": 10.5,
+    "ingredientes": [
+      {
+        "ciqual_id": "12002",
+        "cantidad_g": 200,
+        "label": "1 naranja"
+      },
+      {
+        "ciqual_id": "15001",
+        "cantidad_g": 20,
+        "label": "almendras"
+      }
+    ],
+    "pasos": [
+      "Pelar la naranja y tomar con almendras."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "m-007",
+    "nombre": "Pavo enrollado y aceitunas",
+    "huecos": [
+      "media_manana"
+    ],
+    "categorias": [],
+    "kcal": 106.5,
+    "g_cho": 1.1,
+    "g_pro": 13.5,
+    "g_gra": 5.2,
+    "ingredientes": [
+      {
+        "ciqual_id": "26020",
+        "cantidad_g": 60,
+        "label": "3 lonchas pavo"
+      },
+      {
+        "ciqual_id": "20100",
+        "cantidad_g": 30,
+        "label": "puñado aceitunas"
+      }
+    ],
+    "pasos": [
+      "Enrollar lonchas de pavo.",
+      "Acompañar con aceitunas."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "m-008",
+    "nombre": "Manzana y queso fresco",
+    "huecos": [
+      "media_manana"
+    ],
+    "categorias": [],
+    "kcal": 138.0,
+    "g_cho": 20.7,
+    "g_pro": 7.6,
+    "g_gra": 2.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "12010",
+        "cantidad_g": 150,
+        "label": "1 manzana"
+      },
+      {
+        "ciqual_id": "19020",
+        "cantidad_g": 60,
+        "label": "1 porción queso fresco"
+      }
+    ],
+    "pasos": [
+      "Cortar manzana y queso."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "m-009",
+    "nombre": "Café cortado y tostada con AOVE",
+    "huecos": [
+      "media_manana"
+    ],
+    "categorias": [],
+    "kcal": 169.5,
+    "g_cho": 16.5,
+    "g_pro": 3.6,
+    "g_gra": 9.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 40,
+        "label": "1 mini tostada"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Tostar y aliñar con AOVE."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "m-010",
+    "nombre": "Mini bocadillo de queso fresco",
+    "huecos": [
+      "media_manana"
+    ],
+    "categorias": [],
+    "kcal": 187.7,
+    "g_cho": 24.1,
+    "g_pro": 12.1,
+    "g_gra": 4.2,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 50,
+        "label": "panecillo"
+      },
+      {
+        "ciqual_id": "19020",
+        "cantidad_g": 60,
+        "label": "queso fresco"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 40,
+        "label": "tomate"
+      }
+    ],
+    "pasos": [
+      "Rellenar el panecillo."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-001",
+    "nombre": "Lentejas estofadas con verduras",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "legumbre",
+      "verdura"
+    ],
+    "kcal": 505.8,
+    "g_cho": 69.6,
+    "g_pro": 24.4,
+    "g_gra": 11.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "16002",
+        "cantidad_g": 250,
+        "label": "1 plato lentejas cocidas"
+      },
+      {
+        "ciqual_id": "20060",
+        "cantidad_g": 50,
+        "label": "1/4 cebolla"
+      },
+      {
+        "ciqual_id": "20034",
+        "cantidad_g": 50,
+        "label": "1/2 zanahoria"
+      },
+      {
+        "ciqual_id": "20055",
+        "cantidad_g": 40,
+        "label": "1/4 pimiento"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "1 cda AOVE"
+      },
+      {
+        "ciqual_id": "12010",
+        "cantidad_g": 150,
+        "label": "1 manzana postre"
+      }
+    ],
+    "pasos": [
+      "Sofreír cebolla, zanahoria y pimiento.",
+      "Añadir lentejas y rehogar.",
+      "Postre: manzana."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-002",
+    "nombre": "Garbanzos con espinacas",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "legumbre",
+      "verdura"
+    ],
+    "kcal": 573.1,
+    "g_cho": 65.2,
+    "g_pro": 28.1,
+    "g_gra": 18.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "16001",
+        "cantidad_g": 250,
+        "label": "1 plato garbanzos cocidos"
+      },
+      {
+        "ciqual_id": "20040",
+        "cantidad_g": 100,
+        "label": "espinacas"
+      },
+      {
+        "ciqual_id": "20060",
+        "cantidad_g": 40,
+        "label": "cebolla"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "1 cda AOVE"
+      },
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 40,
+        "label": "pan"
+      }
+    ],
+    "pasos": [
+      "Saltear espinacas con cebolla.",
+      "Añadir garbanzos.",
+      "Servir con pan."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-003",
+    "nombre": "Pollo a la plancha con ensalada",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "verdura"
+    ],
+    "kcal": 392.6,
+    "g_cho": 22.6,
+    "g_pro": 40.5,
+    "g_gra": 14.1,
+    "ingredientes": [
+      {
+        "ciqual_id": "26000",
+        "cantidad_g": 150,
+        "label": "filete pollo"
+      },
+      {
+        "ciqual_id": "20009",
+        "cantidad_g": 80,
+        "label": "lechuga"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 100,
+        "label": "tomate"
+      },
+      {
+        "ciqual_id": "20011",
+        "cantidad_g": 80,
+        "label": "pepino"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      },
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 40,
+        "label": "pan"
+      }
+    ],
+    "pasos": [
+      "Plancha el pollo.",
+      "Aliñar la ensalada.",
+      "Servir con pan."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-004",
+    "nombre": "Merluza al horno con patata",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "pescado",
+      "verdura"
+    ],
+    "kcal": 411.0,
+    "g_cho": 39.7,
+    "g_pro": 33.9,
+    "g_gra": 11.0,
+    "ingredientes": [
+      {
+        "ciqual_id": "28000",
+        "cantidad_g": 180,
+        "label": "filete merluza"
+      },
+      {
+        "ciqual_id": "9210",
+        "cantidad_g": 200,
+        "label": "patata cocida"
+      },
+      {
+        "ciqual_id": "20055",
+        "cantidad_g": 80,
+        "label": "pimiento"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Horno 180º con patata, pimiento y merluza.",
+      "Aliñar con AOVE."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-005",
+    "nombre": "Pasta integral con tomate y atún",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "pescado",
+      "verdura"
+    ],
+    "kcal": 477.5,
+    "g_cho": 60.1,
+    "g_pro": 33.5,
+    "g_gra": 11.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "9111",
+        "cantidad_g": 200,
+        "label": "pasta integral cocida"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 120,
+        "label": "tomate triturado"
+      },
+      {
+        "ciqual_id": "28020",
+        "cantidad_g": 80,
+        "label": "atún al natural"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Cocer la pasta.",
+      "Mezclar con tomate y atún.",
+      "Aliñar con AOVE."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-006",
+    "nombre": "Arroz con pollo y verduras",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "verdura"
+    ],
+    "kcal": 470.3,
+    "g_cho": 56.5,
+    "g_pro": 33.5,
+    "g_gra": 10.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "9100",
+        "cantidad_g": 180,
+        "label": "arroz cocido"
+      },
+      {
+        "ciqual_id": "26000",
+        "cantidad_g": 120,
+        "label": "pollo"
+      },
+      {
+        "ciqual_id": "20055",
+        "cantidad_g": 60,
+        "label": "pimiento"
+      },
+      {
+        "ciqual_id": "20034",
+        "cantidad_g": 50,
+        "label": "zanahoria"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Saltear pollo y verduras.",
+      "Añadir arroz cocido."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-007",
+    "nombre": "Salmón a la plancha con espinacas",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "pescado",
+      "verdura"
+    ],
+    "kcal": 481.5,
+    "g_cho": 18.0,
+    "g_pro": 37.6,
+    "g_gra": 27.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "28010",
+        "cantidad_g": 150,
+        "label": "filete salmón"
+      },
+      {
+        "ciqual_id": "20040",
+        "cantidad_g": 150,
+        "label": "espinacas"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      },
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 40,
+        "label": "pan"
+      }
+    ],
+    "pasos": [
+      "Plancha el salmón.",
+      "Saltear espinacas.",
+      "Servir con pan."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-008",
+    "nombre": "Alubias blancas con verduras",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "legumbre",
+      "verdura"
+    ],
+    "kcal": 431.2,
+    "g_cho": 52.8,
+    "g_pro": 21.4,
+    "g_gra": 11.6,
+    "ingredientes": [
+      {
+        "ciqual_id": "16003",
+        "cantidad_g": 250,
+        "label": "alubias cocidas"
+      },
+      {
+        "ciqual_id": "20060",
+        "cantidad_g": 40,
+        "label": "cebolla"
+      },
+      {
+        "ciqual_id": "20034",
+        "cantidad_g": 50,
+        "label": "zanahoria"
+      },
+      {
+        "ciqual_id": "20055",
+        "cantidad_g": 40,
+        "label": "pimiento"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Sofreír verduras.",
+      "Añadir alubias y cocer 5 min."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-009",
+    "nombre": "Pasta con tomate (clásica)",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "pasta_no_integral",
+      "verdura"
+    ],
+    "kcal": 459.9,
+    "g_cho": 68.1,
+    "g_pro": 15.9,
+    "g_gra": 13.5,
+    "ingredientes": [
+      {
+        "ciqual_id": "9110",
+        "cantidad_g": 200,
+        "label": "pasta cocida"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 150,
+        "label": "tomate triturado"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      },
+      {
+        "ciqual_id": "19020",
+        "cantidad_g": 30,
+        "label": "queso"
+      }
+    ],
+    "pasos": [
+      "Cocer pasta.",
+      "Mezclar con tomate y queso."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-010",
+    "nombre": "Bacalao con pisto",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "pescado",
+      "verdura"
+    ],
+    "kcal": 338.5,
+    "g_cho": 11.6,
+    "g_pro": 38.3,
+    "g_gra": 14.1,
+    "ingredientes": [
+      {
+        "ciqual_id": "28040",
+        "cantidad_g": 180,
+        "label": "bacalao desalado"
+      },
+      {
+        "ciqual_id": "20028",
+        "cantidad_g": 100,
+        "label": "calabacín"
+      },
+      {
+        "ciqual_id": "20080",
+        "cantidad_g": 100,
+        "label": "berenjena"
+      },
+      {
+        "ciqual_id": "20055",
+        "cantidad_g": 60,
+        "label": "pimiento"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 100,
+        "label": "tomate"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 12,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Hacer pisto con verduras.",
+      "Añadir bacalao 5 min."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-011",
+    "nombre": "Pavo a la plancha con brócoli",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "verdura"
+    ],
+    "kcal": 437.9,
+    "g_cho": 32.8,
+    "g_pro": 41.7,
+    "g_gra": 13.0,
+    "ingredientes": [
+      {
+        "ciqual_id": "26020",
+        "cantidad_g": 150,
+        "label": "pechuga pavo"
+      },
+      {
+        "ciqual_id": "20036",
+        "cantidad_g": 200,
+        "label": "brócoli"
+      },
+      {
+        "ciqual_id": "9100",
+        "cantidad_g": 100,
+        "label": "arroz"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Plancha el pavo.",
+      "Cocer brócoli.",
+      "Servir con arroz."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "c-012",
+    "nombre": "Lomo de cerdo con champiñones",
+    "huecos": [
+      "comida"
+    ],
+    "categorias": [
+      "verdura"
+    ],
+    "kcal": 509.9,
+    "g_cho": 41.0,
+    "g_pro": 41.2,
+    "g_gra": 18.9,
+    "ingredientes": [
+      {
+        "ciqual_id": "26010",
+        "cantidad_g": 150,
+        "label": "lomo cerdo"
+      },
+      {
+        "ciqual_id": "20070",
+        "cantidad_g": 150,
+        "label": "champiñones"
+      },
+      {
+        "ciqual_id": "9210",
+        "cantidad_g": 200,
+        "label": "patata"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Plancha el lomo.",
+      "Saltear champiñones.",
+      "Acompañar con patata."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "e-001",
+    "nombre": "Yogur con nueces",
+    "huecos": [
+      "merienda"
+    ],
+    "categorias": [],
+    "kcal": 174.3,
+    "g_cho": 6.9,
+    "g_pro": 6.6,
+    "g_gra": 13.9,
+    "ingredientes": [
+      {
+        "ciqual_id": "19001",
+        "cantidad_g": 125,
+        "label": "yogur natural"
+      },
+      {
+        "ciqual_id": "15002",
+        "cantidad_g": 15,
+        "label": "puñado nueces"
+      }
+    ],
+    "pasos": [
+      "Mezclar."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "e-002",
+    "nombre": "Tostada con queso fresco y tomate",
+    "huecos": [
+      "merienda"
+    ],
+    "categorias": [],
+    "kcal": 260.2,
+    "g_cho": 28.9,
+    "g_pro": 13.1,
+    "g_gra": 9.6,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 60,
+        "label": "rebanada pan integral"
+      },
+      {
+        "ciqual_id": "19020",
+        "cantidad_g": 60,
+        "label": "queso fresco"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 60,
+        "label": "tomate"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 5,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Tostar y montar."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "e-003",
+    "nombre": "Fruta con yogur",
+    "huecos": [
+      "merienda"
+    ],
+    "categorias": [],
+    "kcal": 157.2,
+    "g_cho": 24.5,
+    "g_pro": 4.8,
+    "g_gra": 4.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "19001",
+        "cantidad_g": 125,
+        "label": "yogur"
+      },
+      {
+        "ciqual_id": "12010",
+        "cantidad_g": 150,
+        "label": "manzana"
+      }
+    ],
+    "pasos": [
+      "Cortar la manzana sobre el yogur."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "e-004",
+    "nombre": "Bocadillo pequeño de pavo",
+    "huecos": [
+      "merienda"
+    ],
+    "categorias": [
+      "embutido_magro"
+    ],
+    "kcal": 278.6,
+    "g_cho": 30.6,
+    "g_pro": 17.8,
+    "g_gra": 8.0,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 70,
+        "label": "panecillo"
+      },
+      {
+        "ciqual_id": "26020",
+        "cantidad_g": 50,
+        "label": "lonchas pavo"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 50,
+        "label": "tomate"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 5,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Rellenar el panecillo."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "e-005",
+    "nombre": "Plátano con almendras",
+    "huecos": [
+      "merienda"
+    ],
+    "categorias": [],
+    "kcal": 226.2,
+    "g_cho": 26.5,
+    "g_pro": 5.6,
+    "g_gra": 10.5,
+    "ingredientes": [
+      {
+        "ciqual_id": "12001",
+        "cantidad_g": 120,
+        "label": "plátano"
+      },
+      {
+        "ciqual_id": "15001",
+        "cantidad_g": 20,
+        "label": "almendras"
+      }
+    ],
+    "pasos": [
+      "Tomar plátano con almendras."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "e-006",
+    "nombre": "Yogur con fresas y miel",
+    "huecos": [
+      "merienda"
+    ],
+    "categorias": [],
+    "kcal": 132.2,
+    "g_cho": 18.5,
+    "g_pro": 5.0,
+    "g_gra": 4.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "19001",
+        "cantidad_g": 125,
+        "label": "yogur"
+      },
+      {
+        "ciqual_id": "12015",
+        "cantidad_g": 80,
+        "label": "fresas"
+      },
+      {
+        "ciqual_id": "31001",
+        "cantidad_g": 10,
+        "label": "miel"
+      }
+    ],
+    "pasos": [
+      "Mezclar."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "e-007",
+    "nombre": "Bocadillo pequeño de jamón cocido",
+    "huecos": [
+      "merienda"
+    ],
+    "categorias": [
+      "embutido_magro"
+    ],
+    "kcal": 281.1,
+    "g_cho": 30.9,
+    "g_pro": 15.8,
+    "g_gra": 9.5,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 70,
+        "label": "panecillo"
+      },
+      {
+        "ciqual_id": "26030",
+        "cantidad_g": 50,
+        "label": "jamón cocido"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 50,
+        "label": "tomate"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 5,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Rellenar el panecillo."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "e-008",
+    "nombre": "Naranja y queso fresco",
+    "huecos": [
+      "merienda"
+    ],
+    "categorias": [],
+    "kcal": 147.0,
+    "g_cho": 20.5,
+    "g_pro": 9.4,
+    "g_gra": 2.8,
+    "ingredientes": [
+      {
+        "ciqual_id": "12002",
+        "cantidad_g": 200,
+        "label": "naranja"
+      },
+      {
+        "ciqual_id": "19020",
+        "cantidad_g": 60,
+        "label": "queso fresco"
+      }
+    ],
+    "pasos": [
+      "Tomar naranja y queso."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "e-009",
+    "nombre": "Tostada con AOVE y aceitunas",
+    "huecos": [
+      "merienda"
+    ],
+    "categorias": [],
+    "kcal": 262.4,
+    "g_cho": 25.9,
+    "g_pro": 5.7,
+    "g_gra": 14.6,
+    "ingredientes": [
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 60,
+        "label": "pan integral"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      },
+      {
+        "ciqual_id": "20100",
+        "cantidad_g": 30,
+        "label": "aceitunas"
+      }
+    ],
+    "pasos": [
+      "Tostar y aliñar.",
+      "Acompañar con aceitunas."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "e-010",
+    "nombre": "Manzana con almendras",
+    "huecos": [
+      "merienda"
+    ],
+    "categorias": [],
+    "kcal": 196.8,
+    "g_cho": 20.5,
+    "g_pro": 4.7,
+    "g_gra": 10.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "12010",
+        "cantidad_g": 150,
+        "label": "manzana"
+      },
+      {
+        "ciqual_id": "15001",
+        "cantidad_g": 20,
+        "label": "almendras"
+      }
+    ],
+    "pasos": [
+      "Tomar la manzana con las almendras."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-001",
+    "nombre": "Crema de calabacín y pollo a la plancha",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "verdura"
+    ],
+    "kcal": 285.9,
+    "g_cho": 9.6,
+    "g_pro": 32.2,
+    "g_gra": 12.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "20028",
+        "cantidad_g": 250,
+        "label": "calabacín"
+      },
+      {
+        "ciqual_id": "20060",
+        "cantidad_g": 50,
+        "label": "cebolla"
+      },
+      {
+        "ciqual_id": "26000",
+        "cantidad_g": 120,
+        "label": "pollo"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Cocer calabacín y cebolla, triturar.",
+      "Plancha el pollo."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-002",
+    "nombre": "Tortilla de calabacín",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "verdura"
+    ],
+    "kcal": 355.3,
+    "g_cho": 21.0,
+    "g_pro": 19.9,
+    "g_gra": 20.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "22001",
+        "cantidad_g": 110,
+        "label": "2 huevos"
+      },
+      {
+        "ciqual_id": "20028",
+        "cantidad_g": 150,
+        "label": "calabacín"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      },
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 40,
+        "label": "pan"
+      }
+    ],
+    "pasos": [
+      "Saltear calabacín.",
+      "Añadir huevos y cuajar.",
+      "Servir con pan."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-003",
+    "nombre": "Merluza al vapor con verduras",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "pescado",
+      "verdura"
+    ],
+    "kcal": 273.8,
+    "g_cho": 9.0,
+    "g_pro": 34.7,
+    "g_gra": 9.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "28000",
+        "cantidad_g": 180,
+        "label": "merluza"
+      },
+      {
+        "ciqual_id": "20036",
+        "cantidad_g": 150,
+        "label": "brócoli"
+      },
+      {
+        "ciqual_id": "20034",
+        "cantidad_g": 80,
+        "label": "zanahoria"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Cocer al vapor merluza y verduras.",
+      "Aliñar con AOVE."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-004",
+    "nombre": "Ensalada de garbanzos y atún",
+    "huecos": [
+      "cena",
+      "comida"
+    ],
+    "categorias": [
+      "legumbre",
+      "pescado",
+      "verdura"
+    ],
+    "kcal": 493.7,
+    "g_cho": 42.1,
+    "g_pro": 38.8,
+    "g_gra": 17.1,
+    "ingredientes": [
+      {
+        "ciqual_id": "16001",
+        "cantidad_g": 200,
+        "label": "garbanzos cocidos"
+      },
+      {
+        "ciqual_id": "28020",
+        "cantidad_g": 80,
+        "label": "atún"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 80,
+        "label": "tomate"
+      },
+      {
+        "ciqual_id": "20060",
+        "cantidad_g": 40,
+        "label": "cebolla"
+      },
+      {
+        "ciqual_id": "20100",
+        "cantidad_g": 20,
+        "label": "aceitunas"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Mezclar todo y aliñar."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-005",
+    "nombre": "Sardinas a la plancha con ensalada",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "pescado",
+      "verdura"
+    ],
+    "kcal": 456.7,
+    "g_cho": 21.2,
+    "g_pro": 37.0,
+    "g_gra": 23.2,
+    "ingredientes": [
+      {
+        "ciqual_id": "28030",
+        "cantidad_g": 150,
+        "label": "sardinas"
+      },
+      {
+        "ciqual_id": "20009",
+        "cantidad_g": 80,
+        "label": "lechuga"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 100,
+        "label": "tomate"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      },
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 40,
+        "label": "pan"
+      }
+    ],
+    "pasos": [
+      "Plancha las sardinas.",
+      "Aliñar la ensalada."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-006",
+    "nombre": "Revuelto de espinacas y champiñones",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "verdura"
+    ],
+    "kcal": 259.7,
+    "g_cho": 5.0,
+    "g_pro": 18.4,
+    "g_gra": 18.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "22001",
+        "cantidad_g": 100,
+        "label": "2 huevos"
+      },
+      {
+        "ciqual_id": "20040",
+        "cantidad_g": 100,
+        "label": "espinacas"
+      },
+      {
+        "ciqual_id": "20070",
+        "cantidad_g": 100,
+        "label": "champiñones"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Saltear espinacas y champiñones.",
+      "Añadir huevos y cuajar."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-007",
+    "nombre": "Salmón al horno con verduras",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "pescado",
+      "verdura"
+    ],
+    "kcal": 422.2,
+    "g_cho": 9.5,
+    "g_pro": 33.0,
+    "g_gra": 27.9,
+    "ingredientes": [
+      {
+        "ciqual_id": "28010",
+        "cantidad_g": 150,
+        "label": "salmón"
+      },
+      {
+        "ciqual_id": "20055",
+        "cantidad_g": 80,
+        "label": "pimiento"
+      },
+      {
+        "ciqual_id": "20060",
+        "cantidad_g": 50,
+        "label": "cebolla"
+      },
+      {
+        "ciqual_id": "20028",
+        "cantidad_g": 100,
+        "label": "calabacín"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Horno 180º con salmón y verduras 20 min."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-008",
+    "nombre": "Pavo con verduras salteadas",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "verdura"
+    ],
+    "kcal": 281.0,
+    "g_cho": 9.0,
+    "g_pro": 36.8,
+    "g_gra": 10.1,
+    "ingredientes": [
+      {
+        "ciqual_id": "26020",
+        "cantidad_g": 150,
+        "label": "pavo"
+      },
+      {
+        "ciqual_id": "20055",
+        "cantidad_g": 80,
+        "label": "pimiento"
+      },
+      {
+        "ciqual_id": "20060",
+        "cantidad_g": 40,
+        "label": "cebolla"
+      },
+      {
+        "ciqual_id": "20070",
+        "cantidad_g": 80,
+        "label": "champiñones"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Saltear verduras y pavo en wok."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-009",
+    "nombre": "Crema de verduras y huevo cocido",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "verdura"
+    ],
+    "kcal": 220.8,
+    "g_cho": 10.3,
+    "g_pro": 11.3,
+    "g_gra": 14.7,
+    "ingredientes": [
+      {
+        "ciqual_id": "20028",
+        "cantidad_g": 150,
+        "label": "calabacín"
+      },
+      {
+        "ciqual_id": "20034",
+        "cantidad_g": 80,
+        "label": "zanahoria"
+      },
+      {
+        "ciqual_id": "20009",
+        "cantidad_g": 50,
+        "label": "lechuga"
+      },
+      {
+        "ciqual_id": "22001",
+        "cantidad_g": 60,
+        "label": "1 huevo"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 8,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Cocer y triturar verduras.",
+      "Servir con huevo cocido."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-010",
+    "nombre": "Bacalao a la plancha con judías verdes",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "pescado",
+      "verdura"
+    ],
+    "kcal": 404.0,
+    "g_cho": 23.7,
+    "g_pro": 41.4,
+    "g_gra": 13.0,
+    "ingredientes": [
+      {
+        "ciqual_id": "28040",
+        "cantidad_g": 180,
+        "label": "bacalao"
+      },
+      {
+        "ciqual_id": "20090",
+        "cantidad_g": 200,
+        "label": "judías verdes"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      },
+      {
+        "ciqual_id": "9410",
+        "cantidad_g": 40,
+        "label": "pan"
+      }
+    ],
+    "pasos": [
+      "Plancha el bacalao.",
+      "Cocer judías verdes."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-011",
+    "nombre": "Ensalada templada de pollo",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "verdura"
+    ],
+    "kcal": 297.2,
+    "g_cho": 6.2,
+    "g_pro": 32.3,
+    "g_gra": 15.4,
+    "ingredientes": [
+      {
+        "ciqual_id": "26000",
+        "cantidad_g": 130,
+        "label": "pollo"
+      },
+      {
+        "ciqual_id": "20009",
+        "cantidad_g": 80,
+        "label": "lechuga"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 80,
+        "label": "tomate"
+      },
+      {
+        "ciqual_id": "20011",
+        "cantidad_g": 80,
+        "label": "pepino"
+      },
+      {
+        "ciqual_id": "20100",
+        "cantidad_g": 20,
+        "label": "aceitunas"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Plancha el pollo.",
+      "Mezclar con ensalada y aliñar."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  },
+  {
+    "id": "n-012",
+    "nombre": "Atún a la plancha con pisto ligero",
+    "huecos": [
+      "cena"
+    ],
+    "categorias": [
+      "pescado",
+      "verdura"
+    ],
+    "kcal": 279.7,
+    "g_cho": 7.0,
+    "g_pro": 35.9,
+    "g_gra": 11.6,
+    "ingredientes": [
+      {
+        "ciqual_id": "28020",
+        "cantidad_g": 130,
+        "label": "atún"
+      },
+      {
+        "ciqual_id": "20028",
+        "cantidad_g": 80,
+        "label": "calabacín"
+      },
+      {
+        "ciqual_id": "20080",
+        "cantidad_g": 80,
+        "label": "berenjena"
+      },
+      {
+        "ciqual_id": "20047",
+        "cantidad_g": 80,
+        "label": "tomate"
+      },
+      {
+        "ciqual_id": "17270",
+        "cantidad_g": 10,
+        "label": "AOVE"
+      }
+    ],
+    "pasos": [
+      "Hacer pisto.",
+      "Plancha el atún encima."
+    ],
+    "fuente_macros": "CIQUAL 2025 (subset placeholder)"
+  }
+]
