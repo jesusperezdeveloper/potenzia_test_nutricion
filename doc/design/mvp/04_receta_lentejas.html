@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+
+<html class="light" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lentejas estofadas con verduras</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-bright": "#fafaf2",
+                        "secondary": "#5f6219",
+                        "outline-variant": "#c4c8ba",
+                        "primary": "#294315",
+                        "primary-fixed-dim": "#afd193",
+                        "on-primary-fixed-variant": "#334e1f",
+                        "surface-tint": "#4a6634",
+                        "on-primary": "#ffffff",
+                        "on-background": "#1a1c18",
+                        "tertiary-fixed": "#ffd8ec",
+                        "on-primary-fixed": "#0b2000",
+                        "tertiary-container": "#764363",
+                        "on-tertiary-container": "#f6b5da",
+                        "surface-variant": "#e3e3dc",
+                        "surface-container-lowest": "#ffffff",
+                        "secondary-fixed": "#e5e890",
+                        "on-tertiary-fixed-variant": "#673656",
+                        "outline": "#74796d",
+                        "inverse-primary": "#afd193",
+                        "surface-container-highest": "#e3e3dc",
+                        "surface": "#fafaf2",
+                        "primary-container": "#3f5b2a",
+                        "inverse-surface": "#2f312c",
+                        "inverse-on-surface": "#f1f1ea",
+                        "on-secondary-fixed-variant": "#474a00",
+                        "on-secondary-container": "#65681f",
+                        "surface-container-high": "#e9e9e1",
+                        "on-secondary": "#ffffff",
+                        "on-primary-container": "#b0d294",
+                        "on-tertiary-fixed": "#350a28",
+                        "surface-container-low": "#f4f4ed",
+                        "error-container": "#ffdad6",
+                        "primary-fixed": "#cbedad",
+                        "on-tertiary": "#ffffff",
+                        "on-error": "#ffffff",
+                        "surface-container": "#eeeee7",
+                        "error": "#ba1a1a",
+                        "on-surface-variant": "#44483e",
+                        "secondary-fixed-dim": "#c9cc77",
+                        "on-surface": "#1a1c18",
+                        "tertiary": "#5c2c4b",
+                        "surface-dim": "#dadad3",
+                        "background": "#fafaf2",
+                        "tertiary-fixed-dim": "#f5b3d9",
+                        "on-secondary-fixed": "#1c1d00",
+                        "on-error-container": "#93000a",
+                        "secondary-container": "#e5e890"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "xl": "40px",
+                        "xs": "4px",
+                        "container-margin": "20px",
+                        "xxl": "64px",
+                        "md": "16px",
+                        "lg": "24px",
+                        "base": "4px",
+                        "sm": "8px",
+                        "gutter": "16px"
+                    },
+                    "fontFamily": {
+                        "headline-lg": ["Inter"],
+                        "caption": ["Inter"],
+                        "label-md": ["Inter"],
+                        "body-lg": ["Inter"],
+                        "display-lg": ["Inter"],
+                        "headline-md": ["Inter"],
+                        "body-md": ["Inter"]
+                    },
+                    "fontSize": {
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+                        "caption": ["12px", { "lineHeight": "1.4", "fontWeight": "400" }],
+                        "label-md": ["14px", { "lineHeight": "1.4", "fontWeight": "500" }],
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "display-lg": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "600" }],
+                        "headline-md": ["24px", { "lineHeight": "1.3", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .custom-shadow-sm { box-shadow: 0px 2px 8px rgba(63, 91, 42, 0.05); }
+        .custom-accent-color { color: #C77A3F; }
+        .custom-text-dark { color: #2A2A24; }
+        .custom-text-muted { color: #6B6B5E; }
+        .custom-bg-chips { background-color: #F4ECD3; }
+        .custom-border-radius-top { border-top-left-radius: 24px; border-top-right-radius: 24px; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen pb-xxl font-body-md text-on-surface">
+<!-- Hero Image Section -->
+<div class="relative h-[335px] w-full">
+<img class="w-full h-full object-cover" data-alt="A beautiful, flat-lay illustration style photograph of a rustic terracotta bowl filled with hearty, stewed lentils and vibrant vegetables. The scene is bathed in soft, natural, warm light that enhances the earthy olive green, warm terracotta, and creamy tones of the composition. The aesthetic is organic minimalism, highly appetizing, and perfectly suited for a premium lifestyle and nutrition application." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBiqOP73OUavfVeKJL826OoIxafVKdtw2YmDOO1cHef2z8TsCpVVpn18a1crTM1YCp7Vj6HQHECg3uXJfn96G9OZO9oGZavHvzNmW1sGoc472kf530FxC8JdFIOSDebnLYVajL5LhKrPB8a_LSNc9hVUX-QCjaMai_3dxcjh-5XJbJe2w7Yhkgv1ATukJXhc4-PllC2NcbEw5dG8R8Hbo6e5Ceayi1kY--L-HtmgqBZEPpHgYfliJkVQFzMiPn5xEqFGYmwCizSXQ8"/>
+<!-- Top Actions -->
+<div class="absolute top-0 left-0 right-0 p-container-margin flex justify-between items-start z-10 pt-8">
+<button class="bg-white/80 backdrop-blur-sm w-10 h-10 rounded-full flex items-center justify-center text-primary-container custom-shadow-sm">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+</button>
+<button class="bg-white/80 backdrop-blur-sm w-10 h-10 rounded-full flex items-center justify-center text-primary-container custom-shadow-sm">
+<span class="material-symbols-outlined" data-icon="favorite">favorite</span>
+</button>
+</div>
+</div>
+<!-- Content Card -->
+<main class="relative bg-surface-container-lowest custom-border-radius-top -mt-5 px-container-margin pt-lg pb-xxl custom-shadow-sm z-20">
+<!-- Header Info -->
+<div class="mb-lg">
+<p class="font-caption text-caption custom-text-muted uppercase tracking-wider mb-sm">COMIDA · MIÉRCOLES</p>
+<h1 class="font-headline-lg text-headline-lg custom-text-dark mb-md">Lentejas estofadas con verduras</h1>
+<div class="flex items-center flex-wrap gap-md mb-md">
+<div class="flex items-center gap-xs font-label-md text-label-md custom-text-muted">
+<span class="material-symbols-outlined text-[18px]" data-icon="schedule">schedule</span>
+<span>45 min</span>
+</div>
+<div class="flex items-center gap-xs font-label-md text-label-md custom-text-muted">
+<span class="material-symbols-outlined text-[18px]" data-icon="local_fire_department">local_fire_department</span>
+<span>1 ración</span>
+</div>
+<div class="flex items-center gap-xs font-label-md text-label-md custom-text-muted">
+<span class="material-symbols-outlined text-[18px]" data-icon="eco">eco</span>
+<span>Mediterránea</span>
+</div>
+</div>
+<!-- Calories and Macros -->
+<div class="flex items-center justify-between mt-sm">
+<span class="font-headline-md text-headline-md custom-accent-color">620 kcal</span>
+<div class="flex gap-sm">
+<div class="custom-bg-chips px-3 py-1 rounded-xl font-label-md text-label-md custom-text-dark">P 32 g</div>
+<div class="custom-bg-chips px-3 py-1 rounded-xl font-label-md text-label-md custom-text-dark">C 78 g</div>
+<div class="custom-bg-chips px-3 py-1 rounded-xl font-label-md text-label-md custom-text-dark">G 12 g</div>
+</div>
+</div>
+</div>
+<!-- Ingredients Section -->
+<section class="mb-xl">
+<h2 class="font-headline-md text-[20px] custom-text-dark mb-md">Ingredientes</h2>
+<ul class="flex flex-col gap-sm">
+<li class="flex items-center justify-between py-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<span class="font-body-md text-body-md custom-text-dark">Lentejas pardinas</span>
+</div>
+<span class="font-body-md text-body-md custom-text-muted">80 g</span>
+</li>
+<li class="flex items-center justify-between py-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<span class="font-body-md text-body-md custom-text-dark">Cebolla</span>
+</div>
+<span class="font-body-md text-body-md custom-text-muted">1/2 unidad</span>
+</li>
+<li class="flex items-center justify-between py-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<span class="font-body-md text-body-md custom-text-dark">Zanahoria</span>
+</div>
+<span class="font-body-md text-body-md custom-text-muted">1 unidad</span>
+</li>
+<li class="flex items-center justify-between py-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<span class="font-body-md text-body-md custom-text-dark">Pimiento rojo</span>
+</div>
+<span class="font-body-md text-body-md custom-text-muted">1/2 unidad</span>
+</li>
+<li class="flex items-center justify-between py-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<span class="font-body-md text-body-md custom-text-dark">Ajo</span>
+</div>
+<span class="font-body-md text-body-md custom-text-muted">2 dientes</span>
+</li>
+<li class="flex items-center justify-between py-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<span class="font-body-md text-body-md custom-text-dark">Aceite de oliva virgen extra</span>
+</div>
+<span class="font-body-md text-body-md custom-text-muted">1 cda</span>
+</li>
+<li class="flex items-center justify-between py-xs border-b border-outline-variant/30">
+<div class="flex items-center gap-sm">
+<div class="w-2 h-2 rounded-full bg-primary-container"></div>
+<span class="font-body-md text-body-md custom-text-dark">Pimentón dulce</span>
+</div>
+<span class="font-body-md text-body-md custom-text-muted">1 cdta</span>
+</li>
+</ul>
+</section>
+<!-- Preparation Section -->
+<section>
+<h2 class="font-headline-md text-[20px] custom-text-dark mb-md">Elaboración</h2>
+<div class="flex flex-col gap-lg">
+<div class="flex items-start gap-md">
+<div class="shrink-0 w-8 h-8 rounded-full bg-primary-container flex items-center justify-center font-label-md text-label-md text-on-primary font-bold">1</div>
+<p class="font-body-md text-body-md custom-text-dark pt-1">Pon las lentejas en remojo si es necesario. Pica la cebolla, la zanahoria y el pimiento finamente.</p>
+</div>
+<div class="flex items-start gap-md">
+<div class="shrink-0 w-8 h-8 rounded-full bg-primary-container flex items-center justify-center font-label-md text-label-md text-on-primary font-bold">2</div>
+<p class="font-body-md text-body-md custom-text-dark pt-1">Sofríe la cebolla, el pimiento y la zanahoria en una olla con el aceite de oliva a fuego medio hasta que estén tiernos.</p>
+</div>
+<div class="flex items-start gap-md">
+<div class="shrink-0 w-8 h-8 rounded-full bg-primary-container flex items-center justify-center font-label-md text-label-md text-on-primary font-bold">3</div>
+<p class="font-body-md text-body-md custom-text-dark pt-1">Añade el ajo picado y el pimentón. Remueve rápidamente y añade las lentejas escurridas.</p>
+</div>
+<div class="flex items-start gap-md">
+<div class="shrink-0 w-8 h-8 rounded-full bg-primary-container flex items-center justify-center font-label-md text-label-md text-on-primary font-bold">4</div>
+<p class="font-body-md text-body-md custom-text-dark pt-1">Cuece a fuego medio con agua o caldo hasta que las lentejas estén tiernas (unos 30-40 minutos).</p>
+</div>
+</div>
+</section>
+</main>
+</body></html>

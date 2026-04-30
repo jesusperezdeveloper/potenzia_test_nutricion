@@ -5,6 +5,7 @@ import 'package:go_router/go_router.dart';
 
 import '../../core/constants.dart';
 import '../../core/providers.dart';
+import '../../core/theme.dart';
 import '../../domain/enums.dart';
 import '../../domain/services/plan_generator.dart';
 import 'onboarding_controller.dart';
@@ -101,25 +102,14 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
     final canGoNext = state.stepValido(_step);
 
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Configura tu perfil'),
-        leading: _step == 0
-            ? null
-            : IconButton(
-                icon: const Icon(Icons.arrow_back),
-                onPressed: _back,
-              ),
-        bottom: PreferredSize(
-          preferredSize: const Size.fromHeight(4),
-          child: LinearProgressIndicator(
-            value: (_step + 1) / _totalSteps,
-            minHeight: 4,
-          ),
-        ),
-      ),
       body: SafeArea(
         child: Column(
           children: [
+            _OnboardingHeader(
+              step: _step,
+              totalSteps: _totalSteps,
+              onBack: _step == 0 ? null : _back,
+            ),
             Expanded(
               child: PageView(
                 controller: _pageController,
@@ -135,15 +125,95 @@ class _OnboardingPageState extends ConsumerState<OnboardingPage> {
               ),
             ),
             Padding(
-              padding: const EdgeInsets.fromLTRB(20, 8, 20, 20),
+              padding: const EdgeInsets.fromLTRB(20, 8, 20, 24),
               child: FilledButton(
                 onPressed: canGoNext ? _next : null,
-                child: Text(_step == _totalSteps - 1 ? 'Finalizar' : 'Siguiente'),
+                child: Text(
+                  _step == _totalSteps - 1
+                      ? 'CALCULAR MI PLAN'
+                      : 'CONTINUAR',
+                ),
               ),
             ),
           ],
         ),
       ),
+    );
+  }
+}
+
+class _OnboardingHeader extends StatelessWidget {
+  final int step;
+  final int totalSteps;
+  final VoidCallback? onBack;
+  const _OnboardingHeader({
+    required this.step,
+    required this.totalSteps,
+    required this.onBack,
+  });
+
+  @override
+  Widget build(BuildContext context) {
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(8, 8, 20, 8),
+      child: Column(
+        children: [
+          Row(
+            children: [
+              SizedBox(
+                width: 48,
+                height: 48,
+                child: onBack == null
+                    ? null
+                    : IconButton(
+                        icon: const Icon(Icons.arrow_back,
+                            color: AppColors.textPrimary),
+                        onPressed: onBack,
+                      ),
+              ),
+              const Spacer(),
+              Text(
+                'Paso ${step + 1} de $totalSteps',
+                style: const TextStyle(
+                  fontSize: 13,
+                  fontWeight: FontWeight.w500,
+                  color: AppColors.textMuted,
+                ),
+              ),
+            ],
+          ),
+          const SizedBox(height: 4),
+          Padding(
+            padding: const EdgeInsets.only(left: 12),
+            child: _ProgressSegments(step: step, total: totalSteps),
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+class _ProgressSegments extends StatelessWidget {
+  final int step;
+  final int total;
+  const _ProgressSegments({required this.step, required this.total});
+
+  @override
+  Widget build(BuildContext context) {
+    return Row(
+      children: List.generate(total, (i) {
+        final filled = i <= step;
+        return Expanded(
+          child: Container(
+            margin: EdgeInsets.only(right: i == total - 1 ? 0 : 6),
+            height: 6,
+            decoration: BoxDecoration(
+              color: filled ? AppColors.primary : AppColors.border,
+              borderRadius: BorderRadius.circular(AppRadius.pill),
+            ),
+          ),
+        );
+      }),
     );
   }
 }
@@ -160,16 +230,21 @@ abstract class _StepBase extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) {
     return SingleChildScrollView(
-      padding: const EdgeInsets.fromLTRB(20, 24, 20, 20),
+      padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(titulo, style: Theme.of(context).textTheme.headlineSmall),
+          Text(titulo, style: Theme.of(context).textTheme.headlineLarge),
           if (subtitulo != null) ...[
             const SizedBox(height: 8),
-            Text(subtitulo!,
-                style: TextStyle(
-                    color: Theme.of(context).colorScheme.onSurfaceVariant)),
+            Text(
+              subtitulo!,
+              style: const TextStyle(
+                fontSize: 14,
+                height: 1.5,
+                color: AppColors.textMuted,
+              ),
+            ),
           ],
           const SizedBox(height: 24),
           contenido(context, ref),
@@ -194,8 +269,9 @@ class _StepSexo extends _StepBase {
         final selected = state.sexo == s;
         return Padding(
           padding: const EdgeInsets.only(bottom: 12),
-          child: _OptionTile(
-            label: s.label,
+          child: _OptionCard(
+            icon: s == Sexo.hombre ? Icons.male : Icons.female,
+            title: s.label,
             selected: selected,
             onTap: () => ref.read(onboardingProvider.notifier).setSexo(s),
           ),
@@ -208,7 +284,7 @@ class _StepSexo extends _StepBase {
 class _StepEdad extends _StepBase {
   const _StepEdad();
   @override
-  String get titulo => 'Edad';
+  String get titulo => '¿Cuántos años tienes?';
   @override
   String? get subtitulo => 'Entre $edadMin y $edadMax años.';
 
@@ -220,11 +296,12 @@ class _StepEdad extends _StepBase {
       inputFormatters: [FilteringTextInputFormatter.digitsOnly],
       initialValue: state.edad?.toString(),
       decoration: InputDecoration(
-        labelText: 'Edad (años)',
+        labelText: 'Edad',
         suffixText: 'años',
-        errorText: state.edad != null && (state.edad! < edadMin || state.edad! > edadMax)
-            ? 'Debe estar entre $edadMin y $edadMax'
-            : null,
+        errorText:
+            state.edad != null && (state.edad! < edadMin || state.edad! > edadMax)
+                ? 'Debe estar entre $edadMin y $edadMax'
+                : null,
       ),
       onChanged: (v) {
         final n = int.tryParse(v);
@@ -237,7 +314,7 @@ class _StepEdad extends _StepBase {
 class _StepPeso extends _StepBase {
   const _StepPeso();
   @override
-  String get titulo => 'Peso';
+  String get titulo => '¿Cuánto pesas?';
   @override
   String? get subtitulo => 'En kilogramos. Permite un decimal.';
 
@@ -251,7 +328,7 @@ class _StepPeso extends _StepBase {
       ],
       initialValue: state.pesoKg?.toString().replaceAll('.', ','),
       decoration: InputDecoration(
-        labelText: 'Peso (kg)',
+        labelText: 'Peso',
         suffixText: 'kg',
         errorText: state.pesoKg != null &&
                 (state.pesoKg! < pesoMinKg || state.pesoKg! > pesoMaxKg)
@@ -269,7 +346,7 @@ class _StepPeso extends _StepBase {
 class _StepAltura extends _StepBase {
   const _StepAltura();
   @override
-  String get titulo => 'Altura';
+  String get titulo => '¿Cuánto mides?';
   @override
   String? get subtitulo => 'En centímetros.';
 
@@ -281,7 +358,7 @@ class _StepAltura extends _StepBase {
       inputFormatters: [FilteringTextInputFormatter.digitsOnly],
       initialValue: state.alturaCm?.toString(),
       decoration: InputDecoration(
-        labelText: 'Altura (cm)',
+        labelText: 'Altura',
         suffixText: 'cm',
         errorText: state.alturaCm != null &&
                 (state.alturaCm! < alturaMinCm || state.alturaCm! > alturaMaxCm)
@@ -299,7 +376,7 @@ class _StepAltura extends _StepBase {
 class _StepActividad extends _StepBase {
   const _StepActividad();
   @override
-  String get titulo => 'Nivel de actividad';
+  String get titulo => 'Tu nivel de actividad';
   @override
   String? get subtitulo => 'Tu día a día, no solo el ejercicio.';
 
@@ -311,8 +388,9 @@ class _StepActividad extends _StepBase {
         final selected = state.actividad == a;
         return Padding(
           padding: const EdgeInsets.only(bottom: 10),
-          child: _OptionTile(
-            label: a.label,
+          child: _OptionCard(
+            icon: _activityIcon(a),
+            title: a.label,
             subtitle: a.descripcion,
             selected: selected,
             onTap: () => ref.read(onboardingProvider.notifier).setActividad(a),
@@ -321,6 +399,21 @@ class _StepActividad extends _StepBase {
       }).toList(),
     );
   }
+
+  IconData _activityIcon(Actividad a) {
+    switch (a) {
+      case Actividad.sedentario:
+        return Icons.weekend_outlined;
+      case Actividad.ligero:
+        return Icons.directions_walk;
+      case Actividad.moderado:
+        return Icons.directions_bike;
+      case Actividad.activo:
+        return Icons.directions_run;
+      case Actividad.muyActivo:
+        return Icons.fitness_center;
+    }
+  }
 }
 
 class _StepObjetivo extends _StepBase {
@@ -328,8 +421,7 @@ class _StepObjetivo extends _StepBase {
   @override
   String get titulo => '¿Cuál es tu objetivo?';
   @override
-  String? get subtitulo =>
-      'Ajustaremos las calorías diarias y el reparto de macros.';
+  String? get subtitulo => 'Elige uno. Define las kcal diarias y los macros.';
 
   @override
   Widget contenido(BuildContext context, WidgetRef ref) {
@@ -339,8 +431,10 @@ class _StepObjetivo extends _StepBase {
         final selected = state.objetivo == o;
         return Padding(
           padding: const EdgeInsets.only(bottom: 12),
-          child: _OptionTile(
-            label: o.label,
+          child: _OptionCard(
+            icon: _goalIcon(o),
+            title: o.label,
+            subtitle: _goalSubtitle(o),
             selected: selected,
             onTap: () => ref.read(onboardingProvider.notifier).setObjetivo(o),
           ),
@@ -348,15 +442,39 @@ class _StepObjetivo extends _StepBase {
       }).toList(),
     );
   }
+
+  IconData _goalIcon(Objetivo o) {
+    switch (o) {
+      case Objetivo.perder:
+        return Icons.trending_down;
+      case Objetivo.mantener:
+        return Icons.trending_flat;
+      case Objetivo.ganar:
+        return Icons.trending_up;
+    }
+  }
+
+  String _goalSubtitle(Objetivo o) {
+    switch (o) {
+      case Objetivo.perder:
+        return 'Déficit calórico controlado';
+      case Objetivo.mantener:
+        return 'Equilibrio entre ingesta y gasto';
+      case Objetivo.ganar:
+        return 'Superávit calórico moderado';
+    }
+  }
 }
 
-class _OptionTile extends StatelessWidget {
-  final String label;
+class _OptionCard extends StatelessWidget {
+  final IconData icon;
+  final String title;
   final String? subtitle;
   final bool selected;
   final VoidCallback onTap;
-  const _OptionTile({
-    required this.label,
+  const _OptionCard({
+    required this.icon,
+    required this.title,
     this.subtitle,
     required this.selected,
     required this.onTap,
@@ -364,43 +482,94 @@ class _OptionTile extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final cs = Theme.of(context).colorScheme;
     return InkWell(
-      borderRadius: BorderRadius.circular(14),
+      borderRadius: BorderRadius.circular(AppRadius.card),
       onTap: onTap,
       child: AnimatedContainer(
         duration: const Duration(milliseconds: 150),
-        padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 16),
+        padding: const EdgeInsets.fromLTRB(14, 14, 14, 14),
         decoration: BoxDecoration(
-          color: selected ? cs.primaryContainer.withValues(alpha: 0.4) : Colors.white,
+          color: selected ? AppColors.chipSoft : Colors.white,
           border: Border.all(
-            color: selected ? cs.primary : cs.outlineVariant,
-            width: selected ? 1.5 : 1,
+            color: selected ? AppColors.primary : AppColors.border,
+            width: selected ? 2 : 1,
           ),
-          borderRadius: BorderRadius.circular(14),
+          borderRadius: BorderRadius.circular(AppRadius.card),
         ),
         child: Row(
           children: [
+            Container(
+              width: 48,
+              height: 48,
+              decoration: const BoxDecoration(
+                shape: BoxShape.circle,
+                color: AppColors.chipSoft,
+              ),
+              child: Icon(icon, color: AppColors.primary, size: 24),
+            ),
+            const SizedBox(width: 14),
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(label,
-                      style: const TextStyle(
-                          fontSize: 16, fontWeight: FontWeight.w600)),
+                  Text(
+                    title,
+                    style: const TextStyle(
+                      fontSize: 16,
+                      fontWeight: FontWeight.w600,
+                      color: AppColors.textPrimary,
+                    ),
+                  ),
                   if (subtitle != null) ...[
                     const SizedBox(height: 2),
-                    Text(subtitle!,
-                        style: TextStyle(
-                            fontSize: 13, color: cs.onSurfaceVariant)),
+                    Text(
+                      subtitle!,
+                      style: const TextStyle(
+                        fontSize: 13,
+                        color: AppColors.textMuted,
+                      ),
+                    ),
                   ],
                 ],
               ),
             ),
-            if (selected) Icon(Icons.check_circle, color: cs.primary),
+            const SizedBox(width: 8),
+            _RadioIndicator(selected: selected),
           ],
         ),
       ),
+    );
+  }
+}
+
+class _RadioIndicator extends StatelessWidget {
+  final bool selected;
+  const _RadioIndicator({required this.selected});
+
+  @override
+  Widget build(BuildContext context) {
+    return Container(
+      width: 22,
+      height: 22,
+      decoration: BoxDecoration(
+        shape: BoxShape.circle,
+        border: Border.all(
+          color: selected ? AppColors.primary : AppColors.border,
+          width: 2,
+        ),
+      ),
+      child: selected
+          ? Center(
+              child: Container(
+                width: 10,
+                height: 10,
+                decoration: const BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: AppColors.primary,
+                ),
+              ),
+            )
+          : null,
     );
   }
 }
