@@ -54,12 +54,34 @@ doc/tracking/
 
 <!-- Se mantiene a mano por ahora. Cuando crezca, se genera desde index.json. -->
 
-| ID    | Título | Estado | UCs |
-|-------|--------|--------|-----|
-| _ninguna todavía_ | | | |
+| ID    | Título                                                     | Estado | UCs                       |
+|-------|------------------------------------------------------------|--------|---------------------------|
+| US-01 | Configurar perfil para recibir un plan a medida            | draft  | UC-001, UC-002, UC-003    |
+| US-02 | Ver mi menú semanal generado                               | draft  | UC-004, UC-005, UC-006    |
+| US-03 | Que el plan respete reglas dietéticas mediterráneas        | draft  | UC-007                    |
 
 ## Índice de UC
 
-| ID      | Título | US padre | Estado |
-|---------|--------|----------|--------|
-| _ninguno todavía_ | | | |
+| ID      | Título                                          | US padre | Estado |
+|---------|-------------------------------------------------|----------|--------|
+| UC-001  | Aceptar disclaimer legal/médico                 | US-01    | draft  |
+| UC-002  | Introducir datos antropométricos y objetivo     | US-01    | draft  |
+| UC-003  | Calcular TDEE y reparto de macros               | US-01    | draft  |
+| UC-004  | Visualizar el menú semanal                      | US-02    | draft  |
+| UC-005  | Ver detalle de una receta                       | US-02    | draft  |
+| UC-006  | Regenerar la semana entera                      | US-02    | draft  |
+| UC-007  | Aplicar reglas de frecuencia semanal            | US-03    | draft  |
+
+## Trazabilidad PRD ↔ tracking
+
+Mapping del PRD ([`doc/planning/app_prd.md`](../planning/app_prd.md)) a este tracking. Los IDs de AC se conservan globales (AC-01..AC-32) tal como aparecen en el PRD para mantener trazabilidad directa.
+
+| AC (PRD)         | UC      | US     |
+|------------------|---------|--------|
+| AC-01..AC-03     | UC-001  | US-01  |
+| AC-04..AC-08     | UC-002  | US-01  |
+| AC-09..AC-13     | UC-003  | US-01  |
+| AC-14..AC-18     | UC-004  | US-02  |
+| AC-19..AC-21     | UC-005  | US-02  |
+| AC-22..AC-26     | UC-006  | US-02  |
+| AC-27..AC-32     | UC-007  | US-03  |

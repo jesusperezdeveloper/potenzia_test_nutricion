@@ -2,6 +2,124 @@
   "project": "potenzia_nutrition_app",
   "schema_version": "1.0",
   "updated": "2026-05-14",
-  "user_stories": [],
-  "use_cases": []
+  "user_stories": [
+    {
+      "id": "US-01",
+      "title": "Configurar perfil para recibir un plan a medida",
+      "status": "draft",
+      "file": "us/US-01_onboarding-y-perfil.md",
+      "use_cases": ["UC-001", "UC-002", "UC-003"]
+    },
+    {
+      "id": "US-02",
+      "title": "Ver mi menú semanal generado",
+      "status": "draft",
+      "file": "us/US-02_menu-semanal.md",
+      "use_cases": ["UC-004", "UC-005", "UC-006"]
+    },
+    {
+      "id": "US-03",
+      "title": "Que el plan respete reglas dietéticas mediterráneas",
+      "status": "draft",
+      "file": "us/US-03_reglas-dieteticas-mediterraneas.md",
+      "use_cases": ["UC-007"]
+    }
+  ],
+  "use_cases": [
+    {
+      "id": "UC-001",
+      "title": "Aceptar disclaimer legal/médico",
+      "parent_us": "US-01",
+      "status": "draft",
+      "file": "uc/UC-001_aceptar-disclaimer.md",
+      "acceptance_criteria": [
+        {"id": "AC-01", "status": "pending"},
+        {"id": "AC-02", "status": "pending"},
+        {"id": "AC-03", "status": "pending"}
+      ]
+    },
+    {
+      "id": "UC-002",
+      "title": "Introducir datos antropométricos y objetivo",
+      "parent_us": "US-01",
+      "status": "draft",
+      "file": "uc/UC-002_introducir-datos-antropometricos.md",
+      "acceptance_criteria": [
+        {"id": "AC-04", "status": "pending"},
+        {"id": "AC-05", "status": "pending"},
+        {"id": "AC-06", "status": "pending"},
+        {"id": "AC-07", "status": "pending"},
+        {"id": "AC-08", "status": "pending"}
+      ]
+    },
+    {
+      "id": "UC-003",
+      "title": "Calcular TDEE y reparto de macros",
+      "parent_us": "US-01",
+      "status": "draft",
+      "file": "uc/UC-003_calcular-tdee-y-macros.md",
+      "acceptance_criteria": [
+        {"id": "AC-09", "status": "pending"},
+        {"id": "AC-10", "status": "pending"},
+        {"id": "AC-11", "status": "pending"},
+        {"id": "AC-12", "status": "pending"},
+        {"id": "AC-13", "status": "pending"}
+      ]
+    },
+    {
+      "id": "UC-004",
+      "title": "Visualizar el menú semanal",
+      "parent_us": "US-02",
+      "status": "draft",
+      "file": "uc/UC-004_visualizar-menu-semanal.md",
+      "acceptance_criteria": [
+        {"id": "AC-14", "status": "pending"},
+        {"id": "AC-15", "status": "pending"},
+        {"id": "AC-16", "status": "pending"},
+        {"id": "AC-17", "status": "pending"},
+        {"id": "AC-18", "status": "pending"}
+      ]
+    },
+    {
+      "id": "UC-005",
+      "title": "Ver detalle de una receta",
+      "parent_us": "US-02",
+      "status": "draft",
+      "file": "uc/UC-005_ver-detalle-receta.md",
+      "acceptance_criteria": [
+        {"id": "AC-19", "status": "pending"},
+        {"id": "AC-20", "status": "pending"},
+        {"id": "AC-21", "status": "pending"}
+      ]
+    },
+    {
+      "id": "UC-006",
+      "title": "Regenerar la semana entera",
+      "parent_us": "US-02",
+      "status": "draft",
+      "file": "uc/UC-006_regenerar-semana.md",
+      "acceptance_criteria": [
+        {"id": "AC-22", "status": "pending"},
+        {"id": "AC-23", "status": "pending"},
+        {"id": "AC-24", "status": "pending"},
+        {"id": "AC-25", "status": "pending"},
+        {"id": "AC-26", "status": "pending"}
+      ]
+    },
+    {
+      "id": "UC-007",
+      "title": "Aplicar reglas de frecuencia semanal",
+      "parent_us": "US-03",
+      "status": "draft",
+      "file": "uc/UC-007_aplicar-reglas-frecuencia.md",
+      "acceptance_criteria": [
+        {"id": "AC-27", "status": "pending"},
+        {"id": "AC-28", "status": "pending"},
+        {"id": "AC-29", "status": "pending"},
+        {"id": "AC-30", "status": "pending"},
+        {"id": "AC-31", "status": "pending"},
+        {"id": "AC-32", "status": "pending"}
+      ]
+    }
+  ]
 }
